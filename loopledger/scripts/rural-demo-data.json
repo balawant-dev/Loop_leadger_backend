@@ -1,0 +1,184 @@
+{
+  "expenses": [
+    {
+      "title": "Diesel for irrigation pump / सिंचाई पंप के लिए डीजल",
+      "amount": 2350,
+      "category": "Farming / खेती",
+      "note": "Fuel for watering the wheat field / गेहूं के खेत की सिंचाई के लिए ईंधन"
+    },
+    {
+      "title": "Wheat seeds / गेहूं के बीज",
+      "amount": 1800,
+      "category": "Seeds / बीज",
+      "note": "Certified seed purchased from the village cooperative / गांव की सहकारी समिति से प्रमाणित बीज"
+    },
+    {
+      "title": "Cattle feed / पशुओं का चारा",
+      "amount": 1250,
+      "category": "Livestock / पशुपालन",
+      "note": "Feed for two dairy cows / दो दुधारू गायों के लिए चारा"
+    },
+    {
+      "title": "Drip pipe repair / ड्रिप पाइप की मरम्मत",
+      "amount": 900,
+      "category": "Farm maintenance / खेत की मरम्मत",
+      "note": "Replaced a leaking pipe in the vegetable plot / सब्जी के खेत में रिसता पाइप बदला"
+    },
+    {
+      "title": "Weekly village market travel / साप्ताहिक हाट का किराया",
+      "amount": 420,
+      "category": "Transport / यातायात",
+      "note": "Transport for selling fresh vegetables / ताजी सब्जियां बेचने के लिए आने-जाने का खर्च"
+    }
+  ],
+  "goals": [
+    {
+      "title": "Install a farm water tank / खेत में पानी की टंकी",
+      "targetAmount": 25000,
+      "targetDateDaysFromToday": 365,
+      "description": "Save for a storage tank for dry months / गर्मियों के लिए पानी की टंकी खरीदने की बचत"
+    },
+    {
+      "title": "Buy a seed drill / सीड ड्रिल खरीदना",
+      "targetAmount": 42000,
+      "targetDateDaysFromToday": 300,
+      "description": "Improve sowing speed and spacing / बुवाई की गति और दूरी बेहतर करना"
+    },
+    {
+      "title": "Repair the cattle shed / पशुशाला की मरम्मत",
+      "targetAmount": 18000,
+      "targetDateDaysFromToday": 240,
+      "description": "Prepare a dry and safe shelter before monsoon / मानसून से पहले सुरक्षित और सूखा आश्रय तैयार करना"
+    },
+    {
+      "title": "Start drip irrigation / ड्रिप सिंचाई शुरू करना",
+      "targetAmount": 35000,
+      "targetDateDaysFromToday": 330,
+      "description": "Save for water-efficient irrigation on the vegetable plot / सब्जी के खेत में पानी बचाने वाली सिंचाई"
+    },
+    {
+      "title": "Build an emergency farm fund / खेती के लिए आपातकालीन बचत",
+      "targetAmount": 20000,
+      "targetDateDaysFromToday": 180,
+      "description": "Keep money aside for unexpected seed or equipment costs / बीज या औजार के अचानक खर्च के लिए बचत"
+    }
+  ],
+  "listings": [
+    {
+      "title": "Fresh wheat grain / ताजा गेहूं",
+      "description": "Clean locally grown wheat, available in 50 kg sacks / साफ स्थानीय गेहूं, 50 किलो की बोरियों में उपलब्ध",
+      "price": 1450,
+      "listingType": "SELL",
+      "category": "Grain / अनाज",
+      "location": "Rampur village, Uttar Pradesh / रामपुर गांव, उत्तर प्रदेश"
+    },
+    {
+      "title": "Mustard oil pressing service / सरसों तेल पेराई सेवा",
+      "description": "Traditional cold-press service for locally grown mustard / स्थानीय सरसों की पारंपरिक घानी से पेराई",
+      "price": 300,
+      "listingType": "SERVICE",
+      "category": "Farm service / कृषि सेवा",
+      "location": "Rampur village, Uttar Pradesh / रामपुर गांव, उत्तर प्रदेश"
+    },
+    {
+      "title": "Organic seasonal vegetables / जैविक मौसमी सब्जियां",
+      "description": "Fresh spinach, radish and cauliflower from a family farm / परिवार के खेत से ताजी पालक, मूली और फूलगोभी",
+      "price": 250,
+      "listingType": "SELL",
+      "category": "Vegetables / सब्जियां",
+      "location": "Rampur village, Uttar Pradesh / रामपुर गांव, उत्तर प्रदेश"
+    },
+    {
+      "title": "Tractor tilling service / ट्रैक्टर से खेत की जुताई",
+      "description": "Field ploughing service with an experienced local driver / अनुभवी स्थानीय चालक के साथ खेत की जुताई",
+      "price": 900,
+      "listingType": "SERVICE",
+      "category": "Farm service / कृषि सेवा",
+      "location": "Rampur village, Uttar Pradesh / रामपुर गांव, उत्तर प्रदेश"
+    },
+    {
+      "title": "Village wedding tent setup / गांव में शादी का टेंट",
+      "description": "Local tent, seating and lighting setup for family functions / पारिवारिक कार्यक्रमों के लिए टेंट, बैठक और रोशनी",
+      "price": 12000,
+      "listingType": "WEDDING",
+      "category": "Wedding service / विवाह सेवा",
+      "location": "Rampur village, Uttar Pradesh / रामपुर गांव, उत्तर प्रदेश"
+    }
+  ],
+  "workRequests": [
+    {
+      "title": "Help harvest the wheat field / गेहूं की कटाई में मदद",
+      "description": "Harvest one acre of wheat with the family; lunch will be provided / परिवार के साथ एक एकड़ गेहूं काटना है; दोपहर का खाना मिलेगा",
+      "category": "Farm work / खेत का काम",
+      "location": "Rampur village, Uttar Pradesh / रामपुर गांव, उत्तर प्रदेश",
+      "workersNeeded": 1,
+      "expectedPayPerWorker": 800,
+      "workDateDaysFromToday": 7
+    },
+    {
+      "title": "Prepare the vegetable beds / सब्जी की क्यारियां तैयार करना",
+      "description": "Clear weeds and prepare soil beds for seasonal vegetables / मौसमी सब्जियों के लिए खरपतवार हटाकर क्यारियां बनानी हैं",
+      "category": "Farm work / खेत का काम",
+      "location": "Rampur village, Uttar Pradesh / रामपुर गांव, उत्तर प्रदेश",
+      "workersNeeded": 1,
+      "expectedPayPerWorker": 650,
+      "workDateDaysFromToday": 9
+    },
+    {
+      "title": "Repair the cattle shed roof / पशुशाला की छत की मरम्मत",
+      "description": "Replace a few roof sheets and secure the wooden supports / छत की कुछ चादरें बदलकर लकड़ी के सहारे मजबूत करने हैं",
+      "category": "Repair / मरम्मत",
+      "location": "Rampur village, Uttar Pradesh / रामपुर गांव, उत्तर प्रदेश",
+      "workersNeeded": 1,
+      "expectedPayPerWorker": 1000,
+      "workDateDaysFromToday": 12
+    },
+    {
+      "title": "Pack potatoes for the mandi / मंडी के लिए आलू पैक करना",
+      "description": "Sort and pack harvested potatoes into market sacks / निकाले हुए आलू छांटकर मंडी की बोरियों में भरने हैं",
+      "category": "Packing / पैकिंग",
+      "location": "Rampur village, Uttar Pradesh / रामपुर गांव, उत्तर प्रदेश",
+      "workersNeeded": 1,
+      "expectedPayPerWorker": 700,
+      "workDateDaysFromToday": 14
+    },
+    {
+      "title": "Clean the irrigation channel / सिंचाई नाली की सफाई",
+      "description": "Remove silt and weeds so water reaches the far end of the field / गाद और घास हटाकर खेत के आखिरी हिस्से तक पानी पहुंचाना है",
+      "category": "Farm work / खेत का काम",
+      "location": "Rampur village, Uttar Pradesh / रामपुर गांव, उत्तर प्रदेश",
+      "workersNeeded": 1,
+      "expectedPayPerWorker": 600,
+      "workDateDaysFromToday": 16
+    }
+  ],
+  "offers": [
+    { "workRequestIndex": 0, "proposedAmount": 750 },
+    { "workRequestIndex": 1, "proposedAmount": 620 },
+    { "workRequestIndex": 2, "proposedAmount": 950 },
+    { "workRequestIndex": 3, "proposedAmount": 680 },
+    { "workRequestIndex": 4, "proposedAmount": 560 }
+  ],
+  "messages": [
+    {
+      "offerIndex": 0,
+      "message": "I can start early and finish before sunset. / मैं सुबह जल्दी शुरू करके सूर्यास्त से पहले काम पूरा कर सकता हूं।"
+    },
+    {
+      "offerIndex": 1,
+      "message": "I have experience preparing vegetable beds. / मुझे सब्जियों की क्यारियां तैयार करने का अनुभव है।"
+    },
+    {
+      "offerIndex": 2,
+      "message": "I can bring basic repair tools with me. / मैं मरम्मत के जरूरी औजार साथ ला सकता हूं।"
+    },
+    {
+      "offerIndex": 3,
+      "message": "I will keep the potato sacks dry and sorted. / मैं आलू की बोरियों को सूखा और छांटकर रखूंगा।"
+    },
+    {
+      "offerIndex": 4,
+      "message": "Please show me where the channel starts. / कृपया मुझे दिखा दें कि नाली कहां से शुरू होती है।"
+    }
+  ]
+}
