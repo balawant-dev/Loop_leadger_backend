@@ -5,6 +5,7 @@ import com.balawant.loopledger.dto.response.ListingResponse;
 import com.balawant.loopledger.entity.Listing;
 import com.balawant.loopledger.entity.ListingType;
 import com.balawant.loopledger.entity.User;
+import com.balawant.loopledger.exception.ApiException;
 import com.balawant.loopledger.exception.ResourceNotFoundException;
 import com.balawant.loopledger.repository.ListingRepository;
 import com.balawant.loopledger.repository.UserRepository;
@@ -12,6 +13,7 @@ import com.balawant.loopledger.service.ListingService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
+import org.springframework.http.HttpStatus;
 
 import java.util.List;
 import java.util.stream.Collectors;
@@ -52,7 +54,7 @@ public class ListingServiceImpl implements ListingService {
                 .orElseThrow(() -> new ResourceNotFoundException("Listing not found"));
 
         if (!listing.getUser().getEmail().equals(userEmail)) {
-            throw new RuntimeException("You can only update your own listings");
+            throw new ApiException(HttpStatus.FORBIDDEN, "You can only update your own listings.");
         }
 
         listing.setTitle(request.getTitle());
@@ -73,7 +75,7 @@ public class ListingServiceImpl implements ListingService {
                 .orElseThrow(() -> new ResourceNotFoundException("Listing not found"));
 
         if (!listing.getUser().getEmail().equals(userEmail)) {
-            throw new RuntimeException("You can only delete your own listings");
+            throw new ApiException(HttpStatus.FORBIDDEN, "You can only delete your own listings.");
         }
 
         listing.setIsActive(false);

@@ -8,6 +8,7 @@ import com.balawant.loopledger.dto.response.GoalResponse;
 import com.balawant.loopledger.entity.Expense;
 import com.balawant.loopledger.entity.Goal;
 import com.balawant.loopledger.entity.User;
+import com.balawant.loopledger.exception.ApiException;
 import com.balawant.loopledger.exception.ResourceNotFoundException;
 import com.balawant.loopledger.repository.ExpenseRepository;
 import com.balawant.loopledger.repository.GoalRepository;
@@ -16,6 +17,7 @@ import com.balawant.loopledger.service.FinanceService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
+import org.springframework.http.HttpStatus;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
@@ -88,11 +90,14 @@ public class FinanceServiceImpl implements FinanceService {
     @Override
     @Transactional
     public GoalResponse updateGoalProgress(Long goalId, BigDecimal amount, String userEmail) {
+        if (amount == null || amount.compareTo(BigDecimal.ZERO) <= 0) {
+            throw new ApiException(HttpStatus.BAD_REQUEST, "Progress amount must be greater than zero.");
+        }
         Goal goal = goalRepository.findById(goalId)
                 .orElseThrow(() -> new ResourceNotFoundException("Goal not found"));
 
         if (!goal.getUser().getEmail().equals(userEmail)) {
-            throw new RuntimeException("Unauthorized");
+            throw new ApiException(HttpStatus.FORBIDDEN, "You can only update your own goals.");
         }
 
         BigDecimal newAmount = goal.getCurrentAmount().add(amount);
